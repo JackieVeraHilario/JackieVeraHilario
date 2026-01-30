@@ -1,16 +1,17 @@
-## Hi there 👋
+#
+# 👋 Hola, soy Olivete Kenden
 
-<!--
-**JackieVeraHilario/JackieVeraHilario** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 Ingeniera de Software
 
-Here are some ideas to get you started:
+Apasionada por la tecnología y el desarrollo de software. Actualmente aprendiendo y creciendo en el mundo del desarrollo.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎵 Música: DJ Kenden
+
+Cuando no estoy programando, me puedes encontrar mezclando música como **DJ Kenden**.
+
+## 🚀 Tecnologías que estoy aprendiendo
+
+- Git & GitHub
+
+
+💡 *"La música y el código tienen algo en común: ambos crean algo hermoso de la nada"*
